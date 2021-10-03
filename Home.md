@@ -48,6 +48,7 @@ Amigos code
 * cmd+option+L == format code
 * cmd+shift+t == Create test 
 * ctrl+shift+r == Run test 
+* ctrl+enter == generate a new method
 
 # GIT
 * git log --oneline -5
