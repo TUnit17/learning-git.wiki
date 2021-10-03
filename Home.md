@@ -10,6 +10,7 @@ Amigos code
 - [vim](#vim)
 - [Unix](#unix)
 - [tree](#tree)
+- [Linkz](#linkz)
 
 
 # Terms
