@@ -43,10 +43,11 @@ Amigos code
 * ctrl+w == delete word backwards
 
 # IntelliJ
-* cmd+option+v = extract to variable
-* shift+F6 = rename
-* cmd+option+L = format code
+* cmd+option+v = Extract to variable
+* shift+F6 = Rename
+* cmd+option+L == format code
 * cmd+shift+t == Create test 
+* ctrl+shift+r == Run test 
 
 # GIT
 * git log --oneline -5
