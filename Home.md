@@ -45,7 +45,8 @@ Amigos code
 # IntelliJ
 * cmd+option+v = extract to variable
 * shift+F6 = rename
-* cmd+option+L = format code 
+* cmd+option+L = format code
+* cmd+shift+t == Create test 
 
 # GIT
 * git log --oneline -5
@@ -128,3 +129,5 @@ h    l
 # Linkz
 * https://amigoscode.com/courses/1317178/lectures/30664230
 * https://github.com/fefong/markdown_readme/blob/master/README.md#titles
+* https://junit.org/junit5/docs/5.0.1/api/org/junit/jupiter/api/Assertions.html
+* 
