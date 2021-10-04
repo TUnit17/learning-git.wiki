@@ -41,6 +41,7 @@ Amigos code
 * alt+b == go back
 * alt+f == go forward
 * ctrl+w == delete word backwards
+* highlight + mouse middle click == copy and paste
 
 # IntelliJ
 * cmd+option+v = Extract to variable
@@ -49,6 +50,7 @@ Amigos code
 * cmd+shift+t == Create test 
 * ctrl+shift+r == Run test 
 * ctrl+enter == generate a new method
+* shift+option+up arrow = Move line up
 
 # GIT
 * git log --oneline -5
