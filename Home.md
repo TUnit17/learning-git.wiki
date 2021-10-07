@@ -117,7 +117,7 @@ h    l
 * echo “append something” >> query-1.sql == append to file // note: >> 
 * cat index.js = view contents of file
 * mv <main.go> <tutorials> == move file into folder
-* mv <tutorials/main.go> . == move file up one level
+* mv <anotherTestFile.js> <../TestFolder/> == move file up one level
 * mv tutorials examples == rename a folder
 * touch query.sql == create a file 
 * cd ~	== go to root
