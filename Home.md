@@ -21,12 +21,6 @@ Amigos code
 * auto merge to master
 
 
-**Rebase**
-* What is rebase?
-* master on bottom
-* new commits on top
-* What is squash?
-
 **HEAD:** the current commit in your local repo you are looking at
 * current change = local commit
 * incoming change = remote commit 
