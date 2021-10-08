@@ -53,15 +53,16 @@ Amigos code
 * shift+option+up arrow = Move line up
 
 # GIT
-* git log --oneline -5
-* git checkout <myfile name> = discard changes 
+* git log --oneline -5 == view commits
+* git checkout <my_file> == discard changes 
 * git branch -a
 * git remote -v
 * git amend -m <“my newly amended message”>
-* git checkout -b <my_new_branch> = create a new branch and change to it
+* git checkout -b <my_new_branch> == create a new branch and change to it
 * git push -u origin <new_branch_name> == push new branch to github
 * git push origin main -f == overwrite origin	
-* git branch -d <my_local_branch> = delete local branch
+* git branch -d <my_local_branch> == delete local branch
+* git push origin --delete <my_remote_branch> == delete remote branch
 * git show
 * git rebase -i HEAD~3 = squash
 * git rebase main
