@@ -1,9 +1,6 @@
 Welcome to the learning-git wiki!
 
-Amigos code
-
 # Outline
-- [Terms](#terms)
 - [iTerm2](#iterm2)
 - [IntelliJ](#intellij)
 - [git](#git)
@@ -11,21 +8,6 @@ Amigos code
 - [Unix](#unix)
 - [tree](#tree)
 - [Linkz](#linkz)
-
-
-# Terms
-**Pull request**
-* make a change on feature branch
-* create pull request in Github
-* someone reviews and approves
-* auto merge to master
-
-
-**HEAD:** the current commit in your local repo you are looking at
-* current change = local commit
-* incoming change = remote commit 
-
-
 
 # iTerm2
 * cmd+d == new terminal on side
