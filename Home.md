@@ -18,6 +18,8 @@ Welcome to the learning-git wiki!
 * alt+f == go forward
 * ctrl+w == delete word backwards
 * highlight + mouse middle click == copy and paste
+* right click + annotate == make a note
+    * view + annotations == view annotations
 
 # IntelliJ
 * cmd+option+v = Extract to variable
@@ -45,6 +47,7 @@ Welcome to the learning-git wiki!
 	* fix conflicts
 	* git rebase --continue
 	* git push -f   (only do -f if needed)
+* git reset --soft HEAD~1 == undo the last commit but keep it (do not discard it)
 
 # VIM
 * :q! = quit without saving
