@@ -10,6 +10,9 @@ Welcome to the learning-git wiki!
 - [Linkz](#linkz)
 
 # iTerm2
+* less <test.js> == paginate through with space
+* head <test.js> == see the beginning of file
+* tail <test.js> == see tail of file
 * cmd+d == new terminal on side
 * cmd+t == new terminal tab
 * ctrl+a == front
@@ -105,9 +108,7 @@ h    l
 
 # TREE
 * tree <example> = see folder structure
-* less <test.js> = paginate through with space
-* head <test.js> = see the beginning of file
-* tail <test.js> = see tail of file
+
 	
 
 # Linkz
