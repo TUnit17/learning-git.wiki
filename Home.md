@@ -36,7 +36,8 @@ Welcome to the learning-git wiki!
 
 # PostGres
 * \psql == go into Postgres mode
-* \c == connect
+* \l == list all databases
+* \c <my_db_name> == connect
 * \d == list all tables
 * \d <my_table_name> == show all columns
 * \q == quit
