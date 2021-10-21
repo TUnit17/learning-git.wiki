@@ -35,9 +35,12 @@ Welcome to the learning-git wiki!
 * shift+option+up arrow = Move line up
 
 # PostGres
+* \psql == go into Postgres mode
 * \c == connect
 * \d == list all tables
 * \d <my_table_name> == show all columns
+* \q == quit
+
 
 # GIT
 * git log --oneline -5 == view commits
