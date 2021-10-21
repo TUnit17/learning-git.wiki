@@ -3,6 +3,7 @@ Welcome to the learning-git wiki!
 # Outline
 - [iTerm2](#iterm2)
 - [IntelliJ](#intellij)
+- [PostGres](#postgres)
 - [git](#git)
 - [vim](#vim)
 - [Unix](#unix)
@@ -32,6 +33,11 @@ Welcome to the learning-git wiki!
 * ctrl+shift+r == Run test 
 * ctrl+enter == generate a new method
 * shift+option+up arrow = Move line up
+
+# PostGres
+* \c == connect
+* \d == list all tables
+* \d <my_table_name> == show all columns
 
 # GIT
 * git log --oneline -5 == view commits
