@@ -33,6 +33,7 @@ Welcome to the learning-git wiki!
 * ctrl+shift+r == Run test 
 * ctrl+enter == generate a new method
 * shift+option+up arrow = Move line up
+* cmd+p == show parameter options 
 
 # PostGres
 * \psql == go into Postgres mode
