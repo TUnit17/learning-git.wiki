@@ -34,6 +34,7 @@ Welcome to the learning-git wiki!
 * ctrl+enter == generate a new method
 * shift+option+up arrow = Move line up
 * cmd+p == show parameter options 
+* cmd+y == delete line
 
 # PostGres
 * \psql == go into Postgres mode
