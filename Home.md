@@ -118,6 +118,9 @@ h    l
 * touch query.sql == create a file 
 * cd ~	== go to root
 * rm -r == remove folder and subfolders
+* KILL A PORT
+   * sudo lsof -I :8080 == find PID on port 8080
+   * kill -9 <PID> == KILL PORT 
 
 # TREE
 * tree <example> = see folder structure
