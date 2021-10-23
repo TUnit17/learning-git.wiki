@@ -61,7 +61,7 @@ Welcome to the learning-git wiki!
 * git rebase main
 	* fix conflicts
         * git add .
-	* git rebase --continue
+     	* git rebase --continue
 	* git push -f   (only do -f if needed)
 * git reset --soft HEAD~1 == undo the last commit but keep it (do not discard it)
 
