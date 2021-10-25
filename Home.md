@@ -119,7 +119,7 @@ h    l
 * cd ~	== go to root
 * rm -r == remove folder and subfolders
 * KILL A PORT
-   * sudo lsof -I :8080 == find PID on port 8080
+   * sudo lsof -i :8080 == find PID on port 8080
    * kill -9 <PID> == KILL PORT 
 
 # TREE
