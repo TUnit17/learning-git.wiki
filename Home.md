@@ -35,6 +35,7 @@ Welcome to the learning-git wiki!
 * shift+option+up arrow = Move line up
 * cmd+p == show parameter options 
 * cmd+y == delete line
+* ctrl+g == multi-select
 
 # PostGres
 * \psql == go into Postgres mode
