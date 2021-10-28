@@ -36,6 +36,7 @@ Welcome to the learning-git wiki!
 * cmd+p == show parameter options 
 * cmd+y == delete line
 * ctrl+g == multi-select
+* ctrl+space == autosuggest variable name
 
 # PostGres
 * \psql == go into Postgres mode
@@ -121,7 +122,7 @@ h    l
 * rm -r == remove folder and subfolders
 * KILL A PORT
    * sudo lsof -i :8080 == find PID on port 8080
-   * kill -9 <PID> == KILL PORT 
+   * kill -9 <my_PID> == KILL PORT 
 
 # TREE
 * tree <example> = see folder structure
