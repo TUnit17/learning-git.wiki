@@ -3,6 +3,7 @@
 - [HEAD](#head)
 - [POST](#post)
 - [PUT](#put)
+- [Idempotency](#idempotency)
 
 
 # Pull Request
@@ -23,3 +24,6 @@
 # Put
 * "I want to update the entry"
 * updates an entry 
+
+# Idempotency
+* Idempotency is a Web API design principle defined as the ability to apply the same operation multiple times without changing the result beyond the first try.
