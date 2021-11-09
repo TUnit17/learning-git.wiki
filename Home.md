@@ -103,7 +103,7 @@ h    l
 
 # UNIX
 * curl -0 <https://raw.githubusercontent.com/amigoscode/.../classes.js>
-* grep  -rni <”#end”> . = search for #end, display row number and search is case-insensitive
+* grep  -rni <”#end”> . = search for #end, display row number and search is case-insensitive https://swcarpentry.github.io/shell-novice/07-find/index.html
 * man find = manual for find
 * find . -name <query-1.sql> == find a file named query-1.sql 
 * find . -iname <“main*”> == find all files with name case insensitive
