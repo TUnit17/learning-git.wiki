@@ -119,7 +119,8 @@ h    l
 * mv tutorials examples == rename a folder
 * touch query.sql == create a file 
 * cd ~	== go to root
-* rm -r == remove folder and subfolders
+* rm -r == remove folder and subfolders // Outdated
+* trash <my_filename or director> == move file to trash
 * KILL A PORT
    * sudo lsof -i :8080 == find PID on port 8080
    * kill -9 <my_PID> == KILL PORT 
