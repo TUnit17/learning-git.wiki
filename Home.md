@@ -114,7 +114,7 @@ h    l
 * echo “overwrite something” > query-1.sql == overwrite file // note: > 
 * echo “append something” >> query-1.sql == append to file // note: >> 
 * cat index.js = view contents of file
-* mv <main.go> <tutorials> == move file into folder
+* mv <my_file> <my_directory> == move file into folder, assume the current directory has the file and the destination directory
 * mv <anotherTestFile.js> <../TestFolder/> == move file up one level
 * mv tutorials examples == rename a folder
 * touch query.sql == create a file 
