@@ -66,6 +66,7 @@ Welcome to the learning-git wiki!
      	* git rebase --continue
 	* git push -f   (only do -f if needed)
 * git reset --soft HEAD~1 == undo the last commit but keep it (do not discard it)
+* git remote set-url origin <git://new.url.here>
 
 # VIM
 * :q! = quit without saving
