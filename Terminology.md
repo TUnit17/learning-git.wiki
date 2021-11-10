@@ -4,6 +4,7 @@
 - [POST](#post)
 - [PUT](#put)
 - [Idempotency](#idempotency)
+- [Before](#before)
 
 
 # Pull Request
@@ -27,3 +28,6 @@
 
 # Idempotency
 * Idempotency is a Web API design principle defined as the ability to apply the same operation multiple times without changing the result beyond the first try.
+
+# @Before
+* before each unit test https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
