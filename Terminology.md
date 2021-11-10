@@ -5,6 +5,7 @@
 - [PUT](#put)
 - [Idempotency](#idempotency)
 - [Before](#before)
+- [Mockito](#mockito)
 
 
 # Pull Request
@@ -31,3 +32,7 @@
 
 # @Before
 * before each unit test https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
+
+# Mockito 
+# verify
+* Mockito verify() method can be used to test number of method invocations too. We can test exact number of times, at least once, at least, at most number of invocation times for a mocked method.
