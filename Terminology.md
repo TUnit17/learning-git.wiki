@@ -4,7 +4,7 @@
 - [POST](#post)
 - [PUT](#put)
 - [Idempotency](#idempotency)
-- [Before](#before)
+- [JUnit4](#junit4)
 - [Mockito](#mockito)
 
 
@@ -30,9 +30,8 @@
 # Idempotency
 * Idempotency is a Web API design principle defined as the ability to apply the same operation multiple times without changing the result beyond the first try.
 
-# @Before
-* before each unit test https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
+# JUnit4
+* @Before each unit test https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
 
 # Mockito 
-# verify
-* Mockito verify() method can be used to test number of method invocations too. We can test exact number of times, at least once, at least, at most number of invocation times for a mocked method.
+* verify() method can be used to test number of method invocations too. We can test exact number of times, at least once, at least, at most number of invocation times for a mocked method.
