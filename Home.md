@@ -38,6 +38,7 @@ Welcome to the learning-git wiki!
 * ctrl+g == multi-select
 * ctrl+space == autosuggest variable name
 * shift+shift == global search
+*ctrl+ctrl+gradle+clean+build == run anything + clean and build to check for errors
 
 # PostGres
 * \psql == go into Postgres mode
