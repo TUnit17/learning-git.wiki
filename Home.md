@@ -37,6 +37,7 @@ Welcome to the learning-git wiki!
 * cmd+y == delete line
 * ctrl+g == multi-select
 * ctrl+space == autosuggest variable name
+* shift+shift == global search
 
 # PostGres
 * \psql == go into Postgres mode
