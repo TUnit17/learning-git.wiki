@@ -8,7 +8,9 @@ Welcome to the learning-git wiki!
 - [vim](#vim)
 - [Unix](#unix)
 - [tree](#tree)
+- [Preview](#preview)
 - [Linkz](#linkz)
+
 
 # iTerm2
 * less <test.js> == paginate through with space
@@ -132,7 +134,8 @@ h    l
 # TREE
 * tree <example> = see folder structure
 
-	
+# Preview
+* highlight == ctrl+cmd+h	
 
 # Linkz
 * https://amigoscode.com/courses/1317178/lectures/30664230
